@@ -1,6 +1,8 @@
 # @firecrawl/opencode
 
-[OpenCode](https://opencode.ai) plugin for [Firecrawl](https://firecrawl.dev). It gives your agent primary-source answers from the Firecrawl developer index, structured data from Firecrawl Alexandria providers, and web scraping, crawling, and search through the [Firecrawl CLI](https://github.com/firecrawl/cli).
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one account and one key, and it works in the tools you already use.
+
+This is the [OpenCode](https://opencode.ai) plugin for [Firecrawl](https://firecrawl.dev). It gives your agent primary-source answers from the Firecrawl developer index, structured data from Firecrawl Alexandria providers, and web scraping, crawling, and search through the [Firecrawl CLI](https://github.com/firecrawl/cli).
 
 ## Installation
 
@@ -74,7 +76,7 @@ It takes a `query` plus optional `types` (`doc`, `issue`, `pull_request`, `readm
 
 ### `firecrawl_alexandria`
 
-Finds and runs [Firecrawl Alexandria](https://alexandria.firecrawl.dev) data providers: official APIs, licensed publishers, and Firecrawl indexes that return structured records instead of a web page.
+Finds and runs [Firecrawl Alexandria](https://alexandria.firecrawl.dev) data providers and Firecrawl indexes, which return structured records from the source.
 
 ```
 What has the unemployment rate in California been over the last two years?
